@@ -1,4 +1,4 @@
 {
-  "datos": "{\"app\":\"pos-general\",\"version\":\"1.16.5\",\"url\":\"https://github.com/kevrosales2000/kevstudio-actualizaciones/releases/download/pos-general-v1.16.5/pos-general-1.16.5.bin\",\"sha256\":\"140c3972b886a67a474e2125023a4d8f2ecad2075fd8c9c19060c2b211d4c37f\",\"bytes\":1614048,\"notas\":\"Actualización automática\",\"publicado\":\"2026-12-04T22:49:38.381Z\"}",
-  "firma": "CQlxUdGWQbkWRsg4t4gmrgrILd1KN+pw8uzwJ0hLHmqE0bg7ZuewsNPDnIbtb07e4igX2nHwVz7qL0uhjkcYBw=="
+  "datos": "{\"app\":\"pos-general\",\"version\":\"1.16.6\",\"url\":\"https://github.com/kevrosales2000/kevstudio-actualizaciones/releases/download/pos-general-v1.16.6/pos-general-1.16.6.bin\",\"sha256\":\"fddb09d8ac5abfe0c958b5c7a384a0ed72e1a5c3eea61725431d299e6020a1a7\",\"bytes\":1617095,\"notas\":\"Aviso para actualizar al entrar el administrador. Reporte al panel de Kev Studio.\",\"publicado\":\"2026-12-04T23:06:47.971Z\"}",
+  "firma": "pRZCqAD6nIeBBEL7Ay8kHkxqhIk8kTTGcqcvWJN8IWMYcwQ56MxEH7eB461cWJ9vUHI3uDH4nIa6uf9IJ+rNBw=="
 }
