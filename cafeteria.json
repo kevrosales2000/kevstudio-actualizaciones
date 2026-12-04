@@ -1,4 +1,4 @@
 {
-  "datos": "{\"app\":\"cafeteria\",\"version\":\"4.99.5\",\"url\":\"https://github.com/kevrosales2000/kevstudio-actualizaciones/releases/download/cafeteria-v4.99.5/cafeteria-4.99.5.bin\",\"sha256\":\"9e642360a34e75360149b38e15a2daf0b0ae4bc379af72ed2a89b7058263075e\",\"bytes\":1584790,\"notas\":\"Actualización automática; nombre del cliente desde el SRI\",\"publicado\":\"2026-12-04T22:48:52.265Z\"}",
-  "firma": "kvRGyLVv0FjDm+5s5/M2BPhKjaJWKPKq+ZEHSxcFluYzNbJBaRVslVB4alPSUI9wiA4JM8LY7nMA3iJ4wgKoCg=="
+  "datos": "{\"app\":\"cafeteria\",\"version\":\"4.99.6\",\"url\":\"https://github.com/kevrosales2000/kevstudio-actualizaciones/releases/download/cafeteria-v4.99.6/cafeteria-4.99.6.bin\",\"sha256\":\"15e7c6b88f9d3c0a30b4f8b66014e2d4a7c02898116a0c174637d8323a39c6c8\",\"bytes\":1587843,\"notas\":\"Aviso para actualizar al entrar el administrador. Reporte al panel de Kev Studio.\",\"publicado\":\"2026-12-04T23:06:40.345Z\"}",
+  "firma": "us8hV6CRven3p1PS/bSYSD3Dqez5z27a4odeVLs2mYERnvSn/O4ajog+M1+yWk9DtEmG41HDRYCwup52+BC0Cw=="
 }
