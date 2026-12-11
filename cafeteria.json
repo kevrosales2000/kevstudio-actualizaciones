@@ -1,4 +1,4 @@
 {
-  "datos": "{\"app\":\"cafeteria\",\"version\":\"4.99.8\",\"url\":\"https://github.com/kevrosales2000/kevstudio-actualizaciones/releases/download/cafeteria-v4.99.8/cafeteria-4.99.8.bin\",\"sha256\":\"7c32ed8036ed31bbfbf4e07f3dbcf2bfc606121a09bbf23b4efa5ed0fe98d8fb\",\"bytes\":1595321,\"notas\":\"Cocina: marcar listo de a uno, nuevo estilo; panel con última venta\",\"publicado\":\"2026-12-11T00:11:00.440Z\"}",
-  "firma": "g4M284uWgRhhnZF5xTYyRMSZ2k3qvUshElu28Ovd+phPPAmSLGIVeYqBWfPiM3qwWmh6oRjOSg7xWJeO/FddCQ=="
+  "datos": "{\"app\":\"cafeteria\",\"version\":\"4.99.9\",\"url\":\"https://github.com/kevrosales2000/kevstudio-actualizaciones/releases/download/cafeteria-v4.99.9/cafeteria-4.99.9.bin\",\"sha256\":\"88bca0dd19f6fd0217c5b3bf57362ead9766808daabf034a019f36e40292942f\",\"bytes\":1596799,\"notas\":\"Nuevo estilo de vidrio y aviso al mesero cuando sale parte de su pedido\",\"publicado\":\"2026-12-11T00:26:53.965Z\"}",
+  "firma": "dZfCe5NMATjaoJWDE49mp71iSx2+gww/OP6X5XLkfwtxvKo9+K8MwELmc/OeOkj0LGKsiRZtBYZR2o/ZqFZkCg=="
 }
