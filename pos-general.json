@@ -1,4 +1,4 @@
 {
-  "datos": "{\"app\":\"pos-general\",\"version\":\"1.16.6\",\"url\":\"https://github.com/kevrosales2000/kevstudio-actualizaciones/releases/download/pos-general-v1.16.6/pos-general-1.16.6.bin\",\"sha256\":\"fddb09d8ac5abfe0c958b5c7a384a0ed72e1a5c3eea61725431d299e6020a1a7\",\"bytes\":1617095,\"notas\":\"Aviso para actualizar al entrar el administrador. Reporte al panel de Kev Studio.\",\"publicado\":\"2026-12-04T23:06:47.971Z\"}",
-  "firma": "pRZCqAD6nIeBBEL7Ay8kHkxqhIk8kTTGcqcvWJN8IWMYcwQ56MxEH7eB461cWJ9vUHI3uDH4nIa6uf9IJ+rNBw=="
+  "datos": "{\"app\":\"pos-general\",\"version\":\"1.16.7\",\"url\":\"https://github.com/kevrosales2000/kevstudio-actualizaciones/releases/download/pos-general-v1.16.7/pos-general-1.16.7.bin\",\"sha256\":\"31ac08f805c9dd1142ec2a434e927227158b9925f720ea177743c2e64784487f\",\"bytes\":1621816,\"notas\":\"Movimiento más fluido al cambiar de pantalla y nuevo sonido de cocina\",\"publicado\":\"2026-12-11T00:02:57.061Z\"}",
+  "firma": "jTGxykXpfKXg50MQkNfpxlcKzYlamlikzey1mRQbAWGWbCKfa3uqfAi4nANqmvz1dNa9NFRcbvP12upZtevIAQ=="
 }
