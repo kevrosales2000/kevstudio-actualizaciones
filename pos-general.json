@@ -1,4 +1,4 @@
 {
-  "datos": "{\"app\":\"pos-general\",\"version\":\"1.16.8\",\"url\":\"https://github.com/kevrosales2000/kevstudio-actualizaciones/releases/download/pos-general-v1.16.8/pos-general-1.16.8.bin\",\"sha256\":\"9eb3f77de5f77ce40f7c1b268979af39bbe3ef6229a8b52ae3f0de81de8a311c\",\"bytes\":1624522,\"notas\":\"Cocina: marcar listo de a uno, nuevo estilo; panel con última venta\",\"publicado\":\"2026-12-11T00:11:08.664Z\"}",
-  "firma": "sO6qOwqOYykVS0V4HoBOhIVKbfBXJEvdCnI3XYeoDNZQRCU4gz4jJBrD7BHpl/eJL5CiWUdpk9NtpjPg7JmzDQ=="
+  "datos": "{\"app\":\"pos-general\",\"version\":\"1.16.9\",\"url\":\"https://github.com/kevrosales2000/kevstudio-actualizaciones/releases/download/pos-general-v1.16.9/pos-general-1.16.9.bin\",\"sha256\":\"2f423d9059d47672e7ec4ead946970c8cf91342b2a21f00a13de5d168b532c8c\",\"bytes\":1626005,\"notas\":\"Nuevo estilo de vidrio y aviso al mesero cuando sale parte de su pedido\",\"publicado\":\"2026-12-11T00:27:02.796Z\"}",
+  "firma": "1qWLeaJxRERK/yH4FEqakhc0FMcivz8ZTQjFgwcYZ5HeHLkGqFiGwN6qytBbSFksNdi+1xdiaWBjPuM2qE2YBA=="
 }
