@@ -1,4 +1,4 @@
 {
-  "datos": "{\"app\":\"cafeteria\",\"version\":\"4.99.7\",\"url\":\"https://github.com/kevrosales2000/kevstudio-actualizaciones/releases/download/cafeteria-v4.99.7/cafeteria-4.99.7.bin\",\"sha256\":\"f8dd0662c076fee258396943f64d255233510a2e49de3632c23a6264cb4ce741\",\"bytes\":1592593,\"notas\":\"Movimiento más fluido al cambiar de pantalla y nuevo sonido de cocina\",\"publicado\":\"2026-12-11T00:02:48.392Z\"}",
-  "firma": "s7f1ZU5ia89duUgl+MeasFgC6JIDDZX5W2f3u558eo3+bf1RNNj8TS8U+T07L9pLy6vRQhQNbGjRjEMnGAd+Dw=="
+  "datos": "{\"app\":\"cafeteria\",\"version\":\"4.99.8\",\"url\":\"https://github.com/kevrosales2000/kevstudio-actualizaciones/releases/download/cafeteria-v4.99.8/cafeteria-4.99.8.bin\",\"sha256\":\"7c32ed8036ed31bbfbf4e07f3dbcf2bfc606121a09bbf23b4efa5ed0fe98d8fb\",\"bytes\":1595321,\"notas\":\"Cocina: marcar listo de a uno, nuevo estilo; panel con última venta\",\"publicado\":\"2026-12-11T00:11:00.440Z\"}",
+  "firma": "g4M284uWgRhhnZF5xTYyRMSZ2k3qvUshElu28Ovd+phPPAmSLGIVeYqBWfPiM3qwWmh6oRjOSg7xWJeO/FddCQ=="
 }
