@@ -1,4 +1,4 @@
 {
-  "datos": "{\"app\":\"pos-general\",\"version\":\"1.16.7\",\"url\":\"https://github.com/kevrosales2000/kevstudio-actualizaciones/releases/download/pos-general-v1.16.7/pos-general-1.16.7.bin\",\"sha256\":\"31ac08f805c9dd1142ec2a434e927227158b9925f720ea177743c2e64784487f\",\"bytes\":1621816,\"notas\":\"Movimiento más fluido al cambiar de pantalla y nuevo sonido de cocina\",\"publicado\":\"2026-12-11T00:02:57.061Z\"}",
-  "firma": "jTGxykXpfKXg50MQkNfpxlcKzYlamlikzey1mRQbAWGWbCKfa3uqfAi4nANqmvz1dNa9NFRcbvP12upZtevIAQ=="
+  "datos": "{\"app\":\"pos-general\",\"version\":\"1.16.8\",\"url\":\"https://github.com/kevrosales2000/kevstudio-actualizaciones/releases/download/pos-general-v1.16.8/pos-general-1.16.8.bin\",\"sha256\":\"9eb3f77de5f77ce40f7c1b268979af39bbe3ef6229a8b52ae3f0de81de8a311c\",\"bytes\":1624522,\"notas\":\"Cocina: marcar listo de a uno, nuevo estilo; panel con última venta\",\"publicado\":\"2026-12-11T00:11:08.664Z\"}",
+  "firma": "sO6qOwqOYykVS0V4HoBOhIVKbfBXJEvdCnI3XYeoDNZQRCU4gz4jJBrD7BHpl/eJL5CiWUdpk9NtpjPg7JmzDQ=="
 }
