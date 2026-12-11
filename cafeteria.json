@@ -1,4 +1,4 @@
 {
-  "datos": "{\"app\":\"cafeteria\",\"version\":\"4.99.6\",\"url\":\"https://github.com/kevrosales2000/kevstudio-actualizaciones/releases/download/cafeteria-v4.99.6/cafeteria-4.99.6.bin\",\"sha256\":\"15e7c6b88f9d3c0a30b4f8b66014e2d4a7c02898116a0c174637d8323a39c6c8\",\"bytes\":1587843,\"notas\":\"Aviso para actualizar al entrar el administrador. Reporte al panel de Kev Studio.\",\"publicado\":\"2026-12-04T23:06:40.345Z\"}",
-  "firma": "us8hV6CRven3p1PS/bSYSD3Dqez5z27a4odeVLs2mYERnvSn/O4ajog+M1+yWk9DtEmG41HDRYCwup52+BC0Cw=="
+  "datos": "{\"app\":\"cafeteria\",\"version\":\"4.99.7\",\"url\":\"https://github.com/kevrosales2000/kevstudio-actualizaciones/releases/download/cafeteria-v4.99.7/cafeteria-4.99.7.bin\",\"sha256\":\"f8dd0662c076fee258396943f64d255233510a2e49de3632c23a6264cb4ce741\",\"bytes\":1592593,\"notas\":\"Movimiento más fluido al cambiar de pantalla y nuevo sonido de cocina\",\"publicado\":\"2026-12-11T00:02:48.392Z\"}",
+  "firma": "s7f1ZU5ia89duUgl+MeasFgC6JIDDZX5W2f3u558eo3+bf1RNNj8TS8U+T07L9pLy6vRQhQNbGjRjEMnGAd+Dw=="
 }
